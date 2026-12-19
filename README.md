@@ -1,2 +1,30 @@
 # monitoramento-azure_mvpconf-jundiai-2026-08
 Conteúdos da apresentação "Por que monitorar aplicações e outros recursos no Azure? De menores custos a projetos mais estáveis!". Tecnologias e tópicos abordados: Monitoramento, Observabilidade, Microsoft Azure, Application Insights, OpenTelemetry, Azure Monitor, Log Analytics, Grafana, Prometheus, k6, Docker, Containers, Kubernetes...
+
+---
+
+## Informações sobre o evento
+
+Título da apresentação: **Por que monitorar aplicações e outros recursos no Azure? De menores custos a projetos mais estáveis!**
+
+Evento: **MVPConf Regional Jundiaí - Edição 2026**
+
+Data: **22/08/2026 (sábado)**
+
+Tecnologias e tópicos abordados: **Monitoramento, Observabilidade, Microsoft Azure, Application Insights, OpenTelemetry, Azure Monitor, Log Analytics, Grafana, Prometheus, k6, Docker, Containers, Kubernetes...**
+
+Número de participantes: **?? pessoas (estimativa)**
+
+Site do evento: **https://mvpconf.com.br/regional/jundiai/agosto-2026**
+
+Local: **UniAnchieta - Prédio Administrativo - Avenida Dr. Adoniro Ladeira, 94 - Vila Nova Jundiainópolis - Jundiaí-SP - CEP: 13210-795**
+
+Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
+
+Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
+
+Deixo aqui meus agradecimentos ao **Elton Bordim (Microsoft MVP)**, ao **Gustavo Bellini Bigardi (Microsoft MVP)**, à **Rose Tomaz** e demais organizadores por todo o apoio para que participássemos como palestrantes desta edição do **MVPConf Regional Jundiaí**.
+
+---
+---
+
