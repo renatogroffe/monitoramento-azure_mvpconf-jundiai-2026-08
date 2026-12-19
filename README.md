@@ -26,5 +26,35 @@ Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft
 Deixo aqui meus agradecimentos ao **Elton Bordim (Microsoft MVP)**, ao **Gustavo Bellini Bigardi (Microsoft MVP)**, à **Rose Tomaz**, à **UniAnchieta** e demais organizadores por todo o apoio para que participássemos como palestrantes desta edição do **MVPConf Regional Jundiaí**.
 
 ---
----
 
+7
+
+4
+
+8
+
+16
+
+35
+
+36
+
+44
+
+53
+
+70
+
+85
+
+84
+
+86
+
+89
+
+90  aqui contar
+
+93
+
+107
