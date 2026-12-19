@@ -13,7 +13,7 @@ Data: **22/08/2026 (sábado)**
 
 Tecnologias e tópicos abordados: **Monitoramento, Observabilidade, Microsoft Azure, Application Insights, OpenTelemetry, Azure Monitor, Log Analytics, Grafana, Prometheus, k6, Docker, Containers, Kubernetes...**
 
-Número de participantes: **?? pessoas (estimativa)**
+Número de participantes: **24 pessoas**
 
 Site do evento: **https://mvpconf.com.br/regional/jundiai/agosto-2026**
 
