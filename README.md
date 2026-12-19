@@ -29,13 +29,17 @@ Deixo aqui meus agradecimentos ao **Elton Bordim (Microsoft MVP)**, ao **Gustavo
 
 ![Renato e Milton palestrando 1](img/azure-monitor-007.jpeg)
 
-4
+![Renato e Milton palestrando 2](img/azure-monitor-004.jpeg)
 
-8
+![Renato e Milton palestrando 3](img/azure-monitor-008.jpeg)
 
-16
+![Renato e Milton palestrando 4](img/azure-monitor-016.jpeg)
 
-35
+![Renato e Milton palestrando 5](img/azure-monitor-035.jpeg)
+
+
+
+
 
 36
 
@@ -58,3 +62,7 @@ Deixo aqui meus agradecimentos ao **Elton Bordim (Microsoft MVP)**, ao **Gustavo
 93
 
 107
+
+![Site](/img/site-01.png)
+
+![Grade de Palestras](/img/grade-01.png)
